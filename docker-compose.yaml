@@ -69,7 +69,7 @@ services:
       - network
 
   nodeexporter:
-    image: prom/node-exporter:v1.12.1
+    image: prom/node-exporter:v1.13.1
     volumes:
       - '/:/host:ro,rslave'
     command:
